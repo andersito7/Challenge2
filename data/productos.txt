@@ -1,0 +1,9 @@
+id|nombre|precio|stock|categoria|activo
+1|Arroz Premium|2.5|20|Granos|True
+2|Leche Entera|1.8|3|Lacteos|True
+3|Pan Integral|1.2|10|Panaderia|True
+4|Detergente 1L|3.4|8|Limpieza|True
+5|Galletas Chocolate|2.0|25|Snacks|True
+6|Cafe Molido|3.5|15|Bebidas|True
+7|Galletas de coco|3.9|5|Snacks|False
+8|Galletas de Mango|3.3|14|Snacks|False

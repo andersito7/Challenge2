@@ -1,0 +1,5 @@
+id|username|nombres|apellidos|contrasena|rol|primer_ingreso
+1|ADMIN1|Carlos|Ramirez|Admin123|ADMIN|False
+2|CLIENT1|Ana|Lopez|1234|CLIENTE|False
+3|CLIENT2|Luis|Martinez|Cliente123|CLIENTE|True
+4|BA4|Ramon Luis|Batres Alas|4321|CLIENTE|False
